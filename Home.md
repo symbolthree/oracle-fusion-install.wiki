@@ -1,0 +1,10 @@
+# Preface
+
+About 10 years ago Oracle Fusion was released.  As a Oracle EBS consultant, I also want to keep myself up-to-date about the EBS technologies, so I always have a couple of private instance of Oracle EBS. For versions 11i, R12.1, and R12.2, I have the both blank and Vision instances running in virtual machines.  I tested all the upgrade from 11i to 12.1 then to 12.2 for these instances.  And Fusion was my next milestone.
+
+However, the hardware requirement of runing Fusion was so demanding that, at that time, I didn't think it's wise to make an investment of buying a machine with a min. of 128gb of ram.  Yes, in year 2015, a machine which was capable to have 128gb of ram could cost more than $5000, and the machine could be very massive and noisy that it could not be good for home server environment. Nevertheless, this task was always in my mind, and I believed I could do it in one day.
+
+Fast forward to 2025. After having some time off from work, I look around the job market and most of the Oracle ERP jobs are about Fusion.  The word "Fusion" is old-fushioned now; it's called "Oracle Cloud Applications", probably add the word "AI" very soon. Fusion Application is no longer avilable on-perm since version 11.1.9 (at least what I can find), and it must be in the cloud.  If you want to "try" it, you need to contacy Oracle sales to spin-up a new instance, also signing some agreement and never-ending sales calls from them.
+
+
+
