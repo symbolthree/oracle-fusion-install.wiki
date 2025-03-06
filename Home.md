@@ -12,5 +12,5 @@ As it has been around for more than 10 years, someone should have done it before
 
 After battling for 2 months, I finally able to come up a set of procedure and configuration that will let me to install the Fusion applications without major errors.  I can spin up and shutdown the application, finish all the major tasks (e.g. setup Ledger, post journals, setup HR hierarchy, adding employees, etc).  If I did something wrong, I can just rebuild the whole application from scratch (actually I did it many many time to get the step error-free).  
 
-Disclamer - I try my best to make the steps clear and simple.  I could miss putting down some minor steps since I did it so many time.  If you find anything no working, feel free to raise it in this Github.
+Disclamer - I try my best to make the steps clear and simple.  I could miss putting down some minor steps since I did it so many time.  If you find anything no working, feel free to raise an issue in this Github repo.
 
