@@ -6,5 +6,11 @@ However, the hardware requirement of runing Fusion was so demanding that, at tha
 
 Fast forward to 2025. After having some time off from work, I look around the job market and most of the Oracle ERP jobs are about Fusion.  The word "Fusion" is old-fushioned now; it's called "Oracle Cloud Applications", probably add the word "AI" very soon. Fusion Application is no longer avilable on-perm since version 11.1.9 (at least what I can find), and it must be in the cloud.  If you want to "try" it, you need to contacy Oracle sales to spin-up a new instance, also signing some agreement and never-ending sales calls from them.
 
+The idea of having a Fusion instance in my home server is coming again, and this time I know I should get it done.
 
+As it has been around for more than 10 years, someone should have done it before, and posted the steps online somewhere. Yes I found as much resources as possible, and as expected, they are written in more than 5 years ago, so the steps are out-dated that are not working for current 2025 technical environment.  
+
+After battling for 2 months, I finally able to come up a set of procedure and configuration that will let me to install the Fusion applications without major errors.  I can spin up and shutdown the application, finish all the major tasks (e.g. setup Ledger, post journals, setup HR hierarchy, adding employees, etc).  If I did something wrong, I can just rebuild the whole application from scratch (actually I did it many many time to get the step error-free).  
+
+Disclamer - I try my best to make the steps clear and simple.  I could miss putting down some minor steps since I did it so many time.  If you find anything no working, feel free to raise it in this Github.
 
