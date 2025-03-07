@@ -4,7 +4,7 @@
 
 ## 2. Provisioning
 
-## 3. InstallationQ
+## 3. Installation
 
 ## 4. Administration
 
