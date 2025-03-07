@@ -1,3 +1,5 @@
+Oracle Fusion Applications Installation (2025 Edition)
+
 # Preface
 
 About 10 years ago Oracle Fusion was released.  As a Oracle EBS consultant, I also want to keep myself up-to-date about the EBS technologies, so I always have a couple of private instance of Oracle EBS. For versions 11i, R12.1, and R12.2, I have the both blank and Vision instances running in virtual machines.  I tested all the upgrade from 11i to 12.1 then to 12.2 for these instances.  And Fusion was my next milestone.
