@@ -1,6 +1,6 @@
 # Table of Content
 
-## Preface
+## [Preface](https://github.com/symbolthree/oracle-fusion-install/wiki/Preface)
 ## 1. Preparation
 ## 2. Provisioning
 ## 3. Installation
