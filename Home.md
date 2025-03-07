@@ -1,4 +1,4 @@
-<h1 style="font-family: Georgia, serif; font-weight: 800; font-size:26px; color:slategrey";">Oracle Fusion Applications Installation (<em>2025 Edition</em>)</h1>
+<h1>Oracle Fusion Applications Installation (<em>2025 Edition</em>)</h1>
 
 ## 1. Preparation
 
