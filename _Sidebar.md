@@ -1,4 +1,3 @@
-Home
 Preface
 1. Preparation
 2. Provisioning
