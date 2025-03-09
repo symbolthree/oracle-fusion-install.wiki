@@ -1,5 +1,3 @@
-# VMWare Virtual Machines
-
 - All virtual machines must set the system clock **10 years** before your current time.
 - Set the system clock by booting the VM to BIOS (`power on to firmware`), and change the `System Date` to year 2015.
 
