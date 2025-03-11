@@ -12,7 +12,7 @@
    - ### [Database - Part 1](https://github.com/symbolthree/oracle-fusion-install/wiki/3.-Installation-%E2%80%90-FADB-%E2%80%90-Part-1)
    - ### [Database - Part 2](https://github.com/symbolthree/oracle-fusion-install/wiki/3.-Installation-%E2%80%90-FADB-%E2%80%90-Part-2)
    - ### IDM Applications
-     - #### [Part 1](https://github.com/symbolthree/oracle-fusion-install/wiki/IDM-Installation-%E2%80%90-Part-1)
+     - ### [Part 1](https://github.com/symbolthree/oracle-fusion-install/wiki/IDM-Installation-%E2%80%90-Part-1)
    - ### Fusion Applications
 
 ## 4. Administration
