@@ -36,5 +36,6 @@ cd /oracle/idm/Oracle_IDMLCM1/provisioning/bin
 
 - In `OID Configuration`, enter the database info. The SYS password is `Welcome1`
 
-![image](https://github.com/user-attachments/assets/eddf0e90-d23a-4ed1-bf91-a634ebf37fad)
+![image](https://github.com/user-attachments/assets/9d18e992-c53c-4e12-a0aa-a68d856b31bc)
+
 
