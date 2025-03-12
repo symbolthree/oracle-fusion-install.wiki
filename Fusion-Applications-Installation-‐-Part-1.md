@@ -34,15 +34,13 @@ cd /oracle/prov/provisioning/bin
 
 ![image](https://github.com/user-attachments/assets/d8fff9c6-e856-413a-b99e-1684a20e9b29)
 
-- Oracle Fusion Accounting Hub
+- In `Provisioning Configuration`, select `Oracle Fusion Accounting Hub`. The is the configuration with the smallest footprint, yet it has most of the basic Finance configuration. 
 
 ![image](https://github.com/user-attachments/assets/bc57d476-d474-4d8d-878c-e19f0c1d6306)
 
-- Least amount of resource
-
 ![image](https://github.com/user-attachments/assets/d460950f-9d8e-4534-bb02-f1111e115c98)
 
-- Installation Location
+- In the `Installation Location` screen, all the passwords are `Welcome1`.  We install all the components under `/oracle/fusion`.
 
 ![image](https://github.com/user-attachments/assets/e280d811-7041-45fa-bb9b-80c4a130d392)
 
