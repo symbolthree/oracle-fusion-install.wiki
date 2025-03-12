@@ -13,8 +13,9 @@
    - ### [Database - Part 2](https://github.com/symbolthree/oracle-fusion-install/wiki/3.-Installation-%E2%80%90-FADB-%E2%80%90-Part-2)
    - ### IDM Applications
      - ### [Part 1](https://github.com/symbolthree/oracle-fusion-install/wiki/IDM-Installation-%E2%80%90-Part-1)
+     - ### [Part 2](https://github.com/symbolthree/oracle-fusion-install/wiki/IDM-Installation-%E2%80%90-Part-2)
+     - ### [Part 3](https://github.com/symbolthree/oracle-fusion-install/wiki/IDM-Installation-%E2%80%90-Part-3)
    - ### Fusion Applications
-
 ## 4. Administration
    - ### Client Setup
    - ### Startup / Shutdown procedures
@@ -22,3 +23,4 @@
 ## 6. Preliminary Setup
 
 ## [7. Reference](https://github.com/symbolthree/oracle-fusion-install/wiki/7.-Reference)
+
