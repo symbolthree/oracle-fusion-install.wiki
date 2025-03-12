@@ -44,26 +44,25 @@ cd /oracle/prov/provisioning/bin
 
 ![image](https://github.com/user-attachments/assets/e280d811-7041-45fa-bb9b-80c4a130d392)
 
-- Database Configuration
+- Database Configuration is the info for `FADB` instance
 
 ![image](https://github.com/user-attachments/assets/db8a269e-fb2e-4aa8-8f9a-71ac831c8f25)
 
-- Schema Passwords
+- Schema Passwords & ODI Password, `Welcome1` all the way !
+
 ![image](https://github.com/user-attachments/assets/c03601d7-cc8e-47aa-97ea-9f818887ecd1)
 
-- ODI Password
-
-- Basic Topology
+- In Basic Topology screen, select `One host for all domains`, and enter the FQDM of this node.
 
 ![image](https://github.com/user-attachments/assets/8b242044-bd6f-4e17-86cf-a620bbeba578)
 
-- Web Tier
+- In Web Tier Configuration screen, again the hostname is FQDM of this node.
 
 ![image](https://github.com/user-attachments/assets/4633b8bc-9e8c-4129-9e15-5ec382da5d08)
 
-- Uncheck "Enable Load Balancing"
+- In Load Balancing screen, uncheck `Enable Load Balancing`.
 
-- IDM Properties File
+- IN the IDM Properties File screen, select the idmsetup.properties file created by IDM provisioning.  The content will be loaded and populated in the next few screens.
 
 ![image](https://github.com/user-attachments/assets/e267f762-618c-48da-958b-d6be1911b73f)
 
