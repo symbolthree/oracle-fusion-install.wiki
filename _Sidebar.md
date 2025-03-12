@@ -16,6 +16,8 @@
      - ### [Part 2](https://github.com/symbolthree/oracle-fusion-install/wiki/IDM-Installation-%E2%80%90-Part-2)
      - ### [Part 3](https://github.com/symbolthree/oracle-fusion-install/wiki/IDM-Installation-%E2%80%90-Part-3)
    - ### Fusion Applications
+     - ### [Part 1](https://github.com/symbolthree/oracle-fusion-install/wiki/Fusion-Applications-Installation-%E2%80%90-Part-1)
+     - ### [Part 2](https://github.com/symbolthree/oracle-fusion-install/wiki/Fusion-Applications-Installation-%E2%80%90-Part-2)
 ## 4. Administration
    - ### Client Setup
    - ### Startup / Shutdown procedures
