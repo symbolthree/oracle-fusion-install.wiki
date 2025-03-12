@@ -1,0 +1,49 @@
+After all the provisioning steps are done, you should find the summary file regarding your IDM instance: 
+> /oracle/idm/Oracle_IDMLCM1/provisioning/bin/provision.summary
+
+```
+Summary
+  Global Settings
+    Name: Identity Management Provisioning Response File
+    Version: Ver 1.0
+    Created By: oracle
+    Created Date: 2015-03-10 13:06:25 EDT
+    Installation and configuration directories
+      Installers Directory Location: /mnt/STAGE
+      Application Base: /oracle/idm
+      Applications Configuration: /oracle/idm/config
+  Identity and Policy Management
+    OIM
+      OIM Admin Server Host: faidm-test.symbolthree.com
+      OIM Admin Server Port: 7001
+      OIM Managed Server Host: faidm-test.symbolthree.com
+      OIM Managed Server Port: 14000
+    OAM
+      OAM Admin Server Port: 7001
+      OAM AAA Server Host: faidm-test.symbolthree.com
+      OAM AAA Server Port: 14100
+    OHS Settings
+      OHS Port: 7777
+```
+
+- However, this summary page is not really useful to know what are the URLs of each IDM component.
+
+## ODSM (OID and OVD)
+> http://faidm-test.symbolthree.com:7777/odsm
+
+- Select `connect to a directory` and then `create a new connection`:
+
+![image](https://github.com/user-attachments/assets/62c6d3db-f3ef-4a7b-b89b-ad175182b153)
+
+- OID
+
+![image](https://github.com/user-attachments/assets/c1b8895e-aac8-492a-b11a-1949a4884406)
+
+- OVD
+
+![image](https://github.com/user-attachments/assets/2727b8a4-010b-46a8-ab6e-982f64181f40)
+
+
+
+
+
