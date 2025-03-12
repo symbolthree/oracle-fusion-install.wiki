@@ -1,4 +1,5 @@
-<h1>Oracle Fusion Applications Installation (<em>2025 Edition</em>)</h1>
+# Oracle Fusion Applications Installation (<em>2025 Edition</em>)
+##### By Christopher Ho (christopher.ho@symbolthree.com)
 
 # Table of Content
 
