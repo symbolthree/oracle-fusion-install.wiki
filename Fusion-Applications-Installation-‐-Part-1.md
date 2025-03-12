@@ -76,7 +76,7 @@ cd /oracle/prov/provisioning/bin
 
 ![image](https://github.com/user-attachments/assets/3e847d9b-608b-49ad-b4b4-18fe2e138c11)
 
-- New files generated in 
+- Finish the wizard and new files are generated in 
 ```
 /oracle/prov/provisioning/bin/provisioning.rsp
 /oracle/prov/provisioning/bin/provisioning_data/cwallet.sso
