@@ -82,10 +82,13 @@ weblogic_idm / Welcome1
 
 
 ## OAM
-System Configuration -> Access Manager Settings -> SSO Agent -> OAM Agent -> IAMSuiteAgent
-set Security to Simple
+- System Configuration -> Access Manager Settings -> SSO Agent -> OAM Agent -> IAMSuiteAgent
+> set Security to Simple
 
-Select a WebGate agent. For example, Webgate_IDM.
+![image](https://github.com/user-attachments/assets/fae4162b-5c53-4b8a-9743-185a867d2a96)
+
+
+Select a WebGate agent. For example, Webgate_IDM and Webgate_IDM_11g
 
 Set the AAA Timeout Threshold to 5
 In the User Defined Parameters box, set client_request_retry_attempts to 11.
@@ -96,8 +99,9 @@ If the following logout URLs are not listed, add them.
 /em/targetauth/emaslogout.jsp
 ```
 
-Policy Configuration -> Application Domain -> IAMSuite -> Resource -> Click New Resource
+![image](https://github.com/user-attachments/assets/b6274036-b9b6-47f4-b47d-240c381f0992)
 
+Policy Configuration -> Application Domain -> IAMSuite -> Resource -> Click New Resource
 
 Type: HTTP
 Description: OAM Credential Collector
