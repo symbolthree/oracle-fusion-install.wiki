@@ -40,4 +40,18 @@ cd /oracle/idm/Oracle_IDMLCM1/provisioning/bin
 
 ![image](https://github.com/user-attachments/assets/9d18e992-c53c-4e12-a0aa-a68d856b31bc)
 
+- Use default settings for the rest of the screens. Finally the response file is generated:
+```
+/oracle/idm/Oracle_IDMLCM1/provisioning/bin/provisioning.rsp
+/oracle/idm/Oracle_IDMLCM1/provisioning/bin/provisioning_data/cwallet.sso
+```
+
+### Change IDSTORE values in provisioning.rsp
+- These 3 parameters are at the end of the file. Replace those values:
+```
+IDSTORE_OAMADMINUSER=oamadmin
+IDSTORE_OAMSOFTWAREUSER=oamLDAP
+IDSTORE_OIMADMINUSER=oimLDAP
+```
+
 
