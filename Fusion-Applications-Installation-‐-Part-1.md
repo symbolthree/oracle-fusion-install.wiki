@@ -2,7 +2,10 @@
 
 - Now you are in `FUSION` node.  Similar to IDM provisioning, you need to install the provisioning program, generate a response file, and finally run the provisioning.  
 
+- Same as in `FAIDM`, create OS group and user `oracle`, root folder `/oracle`, and then grant permission `chown oracle:oracle /oracle`. Prepare the JDK and run the installer:
+
 ```
+su - oracle
 unzip <STAGE>/installers/jdk/jdk.zip /oracle
 JAVA_HOME=/oracle/jdk6
 export JAVA_HOME
@@ -12,17 +15,17 @@ cd <STAGE>/installers/faprov/Disk1/
 
 - Similar to IDM LCM, you will be asked to configure the Oracle Inventory directory.  Follow the instructions, and the installer will restart.
 
-- Prequisite Checks
+- In the Prequisite Checks screen, the RPM libraries checked are the same list as of `IDM Provisioning Wizard`.
 
 ![image](https://github.com/user-attachments/assets/063a45b9-4dac-450c-9a77-8a71b28a6284)
 
-- Installation Location
+- Set Installation Location to `/oracle/prov`
 
 ![image](https://github.com/user-attachments/assets/a6476d5d-7fb7-49ae-8294-c518b492c65e)
 
 - Finish the installation and a new folder `/oracle/prov` is created.
 
-- Run the 
+- Now you can start the Provisioning wizard to create the response file:
 
 ```
 cd /oracle/prov/provisioning/bin
