@@ -63,6 +63,15 @@ weblogic_idm / Welcome1
 
 ![image](https://github.com/user-attachments/assets/67b971f5-17a1-4817-b2e8-93f7b5c7bfed)
 
+- OAM
+
+> http://faidm-test.symbolthree.com:7777/oamconsole/
+
+oamdmin / Welcome1
+
+![image](https://github.com/user-attachments/assets/c06b1bef-4289-4548-acc5-7ac0612d804c)
+
+
 - Weblogic Console
 
 > http://faidm-test.symbolthree.com:7777/console/
