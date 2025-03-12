@@ -20,4 +20,67 @@ cd <STAGE>/installers/faprov/Disk1/
 
 ![image](https://github.com/user-attachments/assets/a6476d5d-7fb7-49ae-8294-c518b492c65e)
 
-- Finish the installation and 
+- Finish the installation and a new folder `/oracle/prov` is created.
+
+- Run the 
+
+```
+cd /oracle/prov/provisioning/bin
+./provisioningWizard.sh -ignoreSysPrereqs true &
+```
+
+![image](https://github.com/user-attachments/assets/d8fff9c6-e856-413a-b99e-1684a20e9b29)
+
+- Oracle Fusion Accounting Hub
+
+![image](https://github.com/user-attachments/assets/bc57d476-d474-4d8d-878c-e19f0c1d6306)
+
+- Least amount of resource
+
+![image](https://github.com/user-attachments/assets/d460950f-9d8e-4534-bb02-f1111e115c98)
+
+- Installation Location
+
+![image](https://github.com/user-attachments/assets/e280d811-7041-45fa-bb9b-80c4a130d392)
+
+- Database Configuration
+
+![image](https://github.com/user-attachments/assets/db8a269e-fb2e-4aa8-8f9a-71ac831c8f25)
+
+- Schema Passwords
+![image](https://github.com/user-attachments/assets/c03601d7-cc8e-47aa-97ea-9f818887ecd1)
+
+- ODI Password
+
+- Basic Topology
+
+![image](https://github.com/user-attachments/assets/8b242044-bd6f-4e17-86cf-a620bbeba578)
+
+- Web Tier
+
+![image](https://github.com/user-attachments/assets/4633b8bc-9e8c-4129-9e15-5ec382da5d08)
+
+- Uncheck "Enable Load Balancing"
+
+- IDM Properties File
+
+![image](https://github.com/user-attachments/assets/e267f762-618c-48da-958b-d6be1911b73f)
+
+- Identity Configuration
+
+![image](https://github.com/user-attachments/assets/f8604892-64fc-4705-8203-0e5e8fddd53c)
+
+- Access and OPSS Configuration
+
+![image](https://github.com/user-attachments/assets/19351d31-a958-49c0-b7eb-dd0f2622eaa8)
+
+- IDM Database Configuration
+
+![image](https://github.com/user-attachments/assets/3e847d9b-608b-49ad-b4b4-18fe2e138c11)
+
+- New files generated in 
+```
+/oracle/prov/provisioning/bin/provisioning.rsp
+/oracle/prov/provisioning/bin/provisioning_data/cwallet.sso
+
+```
