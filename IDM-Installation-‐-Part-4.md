@@ -79,3 +79,29 @@ oamadmin / Welcome1
 weblogic_idm / Welcome1
 
 ![image](https://github.com/user-attachments/assets/dedfb9f9-537b-48d4-bab2-20a6af225f10)
+
+
+## OAM
+System Configuration -> Access Manager Settings -> SSO Agent -> OAM Agent -> IAMSuiteAgent
+set Security to Simple
+
+Select a WebGate agent. For example, Webgate_IDM.
+
+Set the AAA Timeout Threshold to 5
+In the User Defined Parameters box, set client_request_retry_attempts to 11.
+If the following logout URLs are not listed, add them.
+```
+/oamsso/logout.html
+/console/jsp/common/logout.jsp
+/em/targetauth/emaslogout.jsp
+```
+
+Policy Configuration -> Application Domain -> IAMSuite -> Resource -> Click New Resource
+
+
+Type: HTTP
+Description: OAM Credential Collector
+Host Identifier: IAMSuiteAgent
+Resource URL: /oam
+Protection Level: Unprotected
+Authentication Policy: Public Policy
