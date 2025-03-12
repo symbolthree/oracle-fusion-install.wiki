@@ -24,7 +24,7 @@
      - ### [Part 2](https://github.com/symbolthree/oracle-fusion-install/wiki/Fusion-Applications-Installation-%E2%80%90-Part-2)
 
 ## 4. Administration
-   - ### Client Setup
+   - ### [Client Setup](https://github.com/symbolthree/oracle-fusion-install/wiki/Client-Setup)
    - ### Startup / Shutdown procedures
 
 ## 6. Preliminary Setup
