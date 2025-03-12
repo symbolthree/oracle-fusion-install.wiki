@@ -29,7 +29,7 @@ Summary
 - However, this summary page is not really useful to know what are the URLs of each IDM component.
 
 ## ODSM (OID and OVD)
-> http://faidm-test.symbolthree.com:7777/odsm
+> http://faidm-test.symbolthree.com:7777/odsm/
 
 - Select `connect to a directory` and then `create a new connection`:
 
@@ -43,7 +43,26 @@ Summary
 
 ![image](https://github.com/user-attachments/assets/2727b8a4-010b-46a8-ab6e-982f64181f40)
 
+- OIM
 
+> http://faidm-test.symbolthree.com:7777/oim/
 
+xelsysadm / Welcome1
 
+![image](https://github.com/user-attachments/assets/de75a8d3-a004-456a-8e7b-425859a4dc4a)
 
+- SOA Infrastructure
+
+> http://faidm-test.symbolthree.com:7777/soa-infra/ 
+
+weblogic_idm / Welcome1
+
+![image](https://github.com/user-attachments/assets/67b971f5-17a1-4817-b2e8-93f7b5c7bfed)
+
+- Weblogic Console
+
+> http://faidm-test.symbolthree.com:7777/console/
+
+weblogic_idm / Welcome1
+
+![image](https://github.com/user-attachments/assets/dedfb9f9-537b-48d4-bab2-20a6af225f10)
