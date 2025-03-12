@@ -62,19 +62,17 @@ cd /oracle/prov/provisioning/bin
 
 - In Load Balancing screen, uncheck `Enable Load Balancing`.
 
-- IN the IDM Properties File screen, select the idmsetup.properties file created by IDM provisioning.  The content will be loaded and populated in the next few screens.
+- In the IDM Properties File screen, select the idmsetup.properties file created by IDM provisioning.  The content will be loaded and populated in the next few screens.
 
 ![image](https://github.com/user-attachments/assets/e267f762-618c-48da-958b-d6be1911b73f)
 
-- Identity Configuration
+- In `Identity Configuration` and `Access and OPSS Configuration` screens, re-enter all the passwords.
 
 ![image](https://github.com/user-attachments/assets/f8604892-64fc-4705-8203-0e5e8fddd53c)
 
-- Access and OPSS Configuration
-
 ![image](https://github.com/user-attachments/assets/19351d31-a958-49c0-b7eb-dd0f2622eaa8)
 
-- IDM Database Configuration
+- In IDM Database Configuration screen, enter the FADB info, and change the schema owner to `FA_MDS`.
 
 ![image](https://github.com/user-attachments/assets/3e847d9b-608b-49ad-b4b4-18fe2e138c11)
 
