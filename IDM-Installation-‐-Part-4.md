@@ -67,7 +67,7 @@ weblogic_idm / Welcome1
 
 > http://faidm-test.symbolthree.com:7777/oamconsole/
 
-oamdmin / Welcome1
+oamadmin / Welcome1
 
 ![image](https://github.com/user-attachments/assets/c06b1bef-4289-4548-acc5-7ac0612d804c)
 
