@@ -23,10 +23,26 @@ To
 <validateFileSystem path="${provisioning.setup.common.core.default.local.domain.home.top}" spacerequiredinmb="0"/>
 ```
 
-- Start the provisioning wizard again, and 
+- Start the provisioning wizard again, and select the provisioning response file just created:
+```
+cd /oracle/prov/provisioning/bin
+./provisioningWizard.sh -ignoreSysPrereqs true &
+```
 
 ![image](https://github.com/user-attachments/assets/5dd21d66-632e-495d-9dca-1505a17b39a0)
 
-- Keep going to the `Prerequisite Check` screen
+- Keep going to the `Prerequisite Check` screen, click "Next" to start the installation process.
 
+![image](https://github.com/user-attachments/assets/d8ccd72e-e462-44d2-8a56-7556e5081410)
 
+- The entire provisioning have 7 stages, and for FAH configuration, this is the time breakdown:
+
+| Stage | Time |
+| -- | -- |
+| Installation | |
+| Preconfigure | |
+| Configure | |
+| Configure Primary / Secondary | |
+| Postconfigure | |
+| Startup | |
+| Validation | |
