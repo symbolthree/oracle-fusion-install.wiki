@@ -35,6 +35,9 @@ cd /oracle/prov/provisioning/bin
 
 ![image](https://github.com/user-attachments/assets/d8ccd72e-e462-44d2-8a56-7556e5081410)
 
+- For any stage, the progress can be found in the output file:
+> tail -f /oracle/fusion/logs/provisioning/planXXXXXX/[hostname]/runProvisioning-[stage].out
+
 - The entire provisioning have 7 stages, and for FAH configuration, this is the time breakdown:
 
 | Stage | Time |
