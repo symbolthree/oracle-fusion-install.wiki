@@ -49,3 +49,20 @@ cd /oracle/prov/provisioning/bin
 | Postconfigure | 95 mins |
 | Startup | 21 mins |
 | Validation | 5 mins |
+
+![image](https://github.com/user-attachments/assets/45b58939-a4dd-4072-b47f-cc8deb1ed0b0)
+
+```
+Tasks with failures/warnings for Functional Setup product family: [2015-03-13 14:02:45 EDT] Functional Setup: common-validate-idstore-policystore validatePolicyStore - BUILD_ERROR : Error 1: The stripe webcenter doesn't exist in policy store
+```
+
+- To ignore Validation Errors, the `Next` button become enabled 
+```
+cd /oracle/fusion/provisioning/phaseguards/
+rm validate-[hostname]-FAILED.grd
+touch validate-[hostname]-ENDED.grd
+touch validate-[hostname]-COMPLETED.grd
+```
+
+![image](https://github.com/user-attachments/assets/0b9500f4-2144-4357-bf1c-5e94ee2b046a)
+
