@@ -44,7 +44,7 @@ cd /oracle/prov/provisioning/bin
 | -- | -- |
 | Installation | 65 mins |
 | Preconfigure | 41 mins |
-| Configure | |
+| Configure | 145 mins |
 | Configure Primary / Secondary | |
 | Postconfigure | |
 | Startup | |
