@@ -29,9 +29,10 @@ Summary
 - However, this summary page is not really useful to know what are the URLs of each IDM component.
 
 ## ODSM (OID and OVD)
+
 > http://faidm-test.symbolthree.com:7777/odsm/
 
-- Select `connect to a directory` and then `create a new connection`:
+- Select `connect to a directory` and then `create a new connection`.  Credentials are `cn=orcladmin / Welcome1`:
 
 ![image](https://github.com/user-attachments/assets/62c6d3db-f3ef-4a7b-b89b-ad175182b153)
 
@@ -51,7 +52,7 @@ Summary
 
 > http://faidm-test.symbolthree.com:7777/oim/
 
-xelsysadm / Welcome1
+- Credentials: `xelsysadm / Welcome1`
 
 ![image](https://github.com/user-attachments/assets/de75a8d3-a004-456a-8e7b-425859a4dc4a)
 
@@ -59,7 +60,7 @@ xelsysadm / Welcome1
 
 > http://faidm-test.symbolthree.com:7777/soa-infra/ 
 
-weblogic_idm / Welcome1
+- Credentials: `weblogic_idm / Welcome1`
 
 ![image](https://github.com/user-attachments/assets/67b971f5-17a1-4817-b2e8-93f7b5c7bfed)
 
@@ -67,7 +68,7 @@ weblogic_idm / Welcome1
 
 > http://faidm-test.symbolthree.com:7777/oamconsole/
 
-oamadmin / Welcome1
+- Credentials: `oamadmin / Welcome1`
 
 ![image](https://github.com/user-attachments/assets/c06b1bef-4289-4548-acc5-7ac0612d804c)
 
@@ -75,7 +76,7 @@ oamadmin / Welcome1
 
 > http://faidm-test.symbolthree.com:7777/console/
 
-weblogic_idm / Welcome1
+- Credentials: `weblogic_idm / Welcome1`
 
 ![image](https://github.com/user-attachments/assets/dedfb9f9-537b-48d4-bab2-20a6af225f10)
 
