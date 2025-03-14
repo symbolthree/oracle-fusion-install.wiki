@@ -51,7 +51,7 @@ cd /oracle/prov/provisioning/bin
 | Validation | 5 mins |
 | **TOTAL** | **380 mins (~ 6 hrs)** |
 
-- In the validation stage, you could see this eror:
+- In the validation stage, you could see this error:
 ![image](https://github.com/user-attachments/assets/45b58939-a4dd-4072-b47f-cc8deb1ed0b0)
 
 ```
