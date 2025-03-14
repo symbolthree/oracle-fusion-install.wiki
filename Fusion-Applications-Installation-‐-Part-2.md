@@ -70,3 +70,11 @@ touch validate-[hostname]-COMPLETED.grd
 
 ![image](https://github.com/user-attachments/assets/0b9500f4-2144-4357-bf1c-5e94ee2b046a)
 
+- But, to ensure it's really working, we need to at least log on to the application and see whether it's running fine. The home page URL is
+> https://[hostname]:10614/homePage/
+- It will redirect to OAM single sign-on page.  The default administrator user is `FAADMIN', password `Welcome1`.
+
+![image](https://github.com/user-attachments/assets/81b21dd8-1b98-48eb-bf51-37ff62546f5c)
+
+
+
