@@ -1,6 +1,6 @@
-Now we're in the final provisioning step, the most time-consuming and CPU/memory intensive procedure. 
+Now we're going to start the final provisioning step, the most time-consuming and CPU/memory intensive procedure.
 
-- In order by pass the pre-req checking, some requirements are needed to be changed inside the Ant script:
+- In order by pass the pre-requisite checking, some requirements are needed to be changed inside the Ant script:
 
 > /oracle/prov/provisioning/provisioning-build/fs-build.xml
 
@@ -13,8 +13,7 @@ To
 ```
 
 > /oracle/prov/provisioning/provisioning-build/common-preverify-build.xml
-- Change the attribute value of `spacerequiredinmb` to "0"
-e.g. 
+
 ```
 From
 <validateFileSystem path="${provisioning.setup.common.core.default.local.domain.home.top}"
@@ -22,6 +21,7 @@ From
 To
 <validateFileSystem path="${provisioning.setup.common.core.default.local.domain.home.top}" spacerequiredinmb="0"/>
 ```
+- Change the attribute value of `spacerequiredinmb`
 
 - Start the provisioning wizard again, and select the provisioning response file just created:
 ```
@@ -38,7 +38,7 @@ cd /oracle/prov/provisioning/bin
 - For any stage, the progress can be found in the output file:
 > tail -f /oracle/fusion/logs/provisioning/planXXXXXX/[hostname]/runProvisioning-[stage].out
 
-- The entire provisioning have 7 stages, and for FAH configuration, this is the time breakdown:
+- The entire provisioning have 7 stages, and for FAH configuration, this is the time breakdown in my environment:
 
 | Stage | Time |
 | -- | -- |
@@ -49,20 +49,24 @@ cd /oracle/prov/provisioning/bin
 | Postconfigure | 95 mins |
 | Startup | 21 mins |
 | Validation | 5 mins |
+| **TOTAL** | **380 mins (~ 6 hrs)** |
 
+- In the validation stage, you could see this eror:
 ![image](https://github.com/user-attachments/assets/45b58939-a4dd-4072-b47f-cc8deb1ed0b0)
 
 ```
 Tasks with failures/warnings for Functional Setup product family: [2015-03-13 14:02:45 EDT] Functional Setup: common-validate-idstore-policystore validatePolicyStore - BUILD_ERROR : Error 1: The stripe webcenter doesn't exist in policy store
 ```
 
-- To ignore Validation Errors, the `Next` button become enabled 
+- This is a known false alarm. So to ignore this validation errors, you can make this change and then the `Next` button will become enabled:
 ```
 cd /oracle/fusion/provisioning/phaseguards/
 rm validate-[hostname]-FAILED.grd
 touch validate-[hostname]-ENDED.grd
 touch validate-[hostname]-COMPLETED.grd
 ```
+
+- Finally you can see the `Installation Complete` screen. Hurray ! You make it !
 
 ![image](https://github.com/user-attachments/assets/0b9500f4-2144-4357-bf1c-5e94ee2b046a)
 
