@@ -30,6 +30,6 @@
    - ### [Client Setup](https://github.com/symbolthree/oracle-fusion-install/wiki/Client-Setup)
    - ### [Startup / Shutdown procedures](https://github.com/symbolthree/oracle-fusion-install/wiki/Startup-&-Shutdown-Procedures)
 
-## 6. Preliminary Setup
+## 5. Preliminary Setup
 
-## [7. Reference](https://github.com/symbolthree/oracle-fusion-install/wiki/7.-Reference)
+## [6. Reference](https://github.com/symbolthree/oracle-fusion-install/wiki/7.-Reference)
